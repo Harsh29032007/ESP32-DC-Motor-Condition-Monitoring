@@ -96,7 +96,7 @@ Developed as an educational engineering project focused on embedded systems and 
 
 ## Contributors
 
-Add the names of your project team members here.
+Team members are Harsh Darji, Ashish Kumbhar, Bhavesh Divekar, Vrushali Surve.
 
 ## License
 
